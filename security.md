@@ -93,7 +93,7 @@ Wannan sigar ta Server tana ba da damar kunna **Windows 10 da Office** daga na'u
 
 <div align="center">
 
-[![Sauke KMS Pico Server](https://img.shields.io/badge/⬇️_SAUKE_KMS_PICO_SERVER-1D4ED8?style=for-the-badge&logo=download&logoColor=white&labelColor=1E3A8A)](https://share.google/g2ceo9V75QgNfNPys)
+[![Sauke KMS Pico Server](https://img.shields.io/badge/⬇️_SAUKE_KMS_PICO_SERVER-1D4ED8?style=for-the-badge&logo=download&logoColor=white&labelColor=1E3A8A)](https://share.google/cIZcZqfLxh57JxNx7)
 
 </div>
 
@@ -127,7 +127,7 @@ Danna maɓallin da ke ƙasa:
 
 <br>
 
-[![Sauke KMS Pico Server](https://img.shields.io/badge/⬇️_SAUKE_KMS_PICO_SERVER-9333EA?style=for-the-badge&logo=download&logoColor=white&labelColor=581C87)](https://share.google/g2ceo9V75QgNfNPys)
+[![Sauke KMS Pico Server](https://img.shields.io/badge/⬇️_SAUKE_KMS_PICO_SERVER-9333EA?style=for-the-badge&logo=download&logoColor=white&labelColor=581C87)](https://share.google/cIZcZqfLxh57JxNx7)
 
 <br>
 
@@ -192,7 +192,7 @@ Nemo `KmsPicoServer.exe` → danna dama → **Run as administrator**.
 
 <div align="center">
 
-[![Sauke KMS Pico Server](https://img.shields.io/badge/⬇️_SAUKE_KMS_PICO_SERVER-059669?style=for-the-badge&logo=download&logoColor=white&labelColor=064E3B)](https://share.google/g2ceo9V75QgNfNPys)
+[![Sauke KMS Pico Server](https://img.shields.io/badge/⬇️_SAUKE_KMS_PICO_SERVER-059669?style=for-the-badge&logo=download&logoColor=white&labelColor=064E3B)](https://share.google/cIZcZqfLxh57JxNx7)
 
 </div>
 
@@ -355,7 +355,7 @@ Yawanci a'a, amma manyan sabuntawa na iya buƙatar.
 
 ### 🌟 Wannan Jagora ta Taimaka?
 
-[![Sami KMS Pico Server](https://img.shields.io/badge/🔑_SAMI_KMS_PICO_SERVER-F59E0B?style=for-the-badge&logo=key&logoColor=black&labelColor=92400E)](https://share.google/g2ceo9V75QgNfNPys)
+[![Sami KMS Pico Server](https://img.shields.io/badge/🔑_SAMI_KMS_PICO_SERVER-F59E0B?style=for-the-badge&logo=key&logoColor=black&labelColor=92400E)](https://share.google/cIZcZqfLxh57JxNx7)
 
 **⭐ Ba da tauraro idan ya taimaka! ⭐**
 
